@@ -651,6 +651,7 @@ class UnitOfVolumeFlowRate(StrEnum):
     CUBIC_METERS_PER_MINUTE = "m³/min"
     CUBIC_METERS_PER_SECOND = "m³/s"
     CUBIC_FEET_PER_MINUTE = "ft³/min"
+    CUBIC_FEET_PER_HOUR = "ft³/h"
     LITERS_PER_HOUR = "L/h"
     LITERS_PER_MINUTE = "L/min"
     LITERS_PER_SECOND = "L/s"

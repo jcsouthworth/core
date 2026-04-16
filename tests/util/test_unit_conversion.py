@@ -1184,6 +1184,18 @@ _CONVERTED_VALUE: dict[
         ),
         (
             1,
+            UnitOfVolumeFlowRate.CUBIC_FEET_PER_HOUR,
+            0.0283168,
+            UnitOfVolumeFlowRate.CUBIC_METERS_PER_HOUR,
+        ),
+        (
+            1,
+            UnitOfVolumeFlowRate.CUBIC_METERS_PER_HOUR,
+            35.3146667,
+            UnitOfVolumeFlowRate.CUBIC_FEET_PER_HOUR,
+        ),
+        (
+            1,
             UnitOfVolumeFlowRate.LITERS_PER_HOUR,
             0.264172052,
             UnitOfVolumeFlowRate.GALLONS_PER_HOUR,
